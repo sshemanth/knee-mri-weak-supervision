@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Weak supervision for multi-finding knee MRI from multilingual radiology reports"
+message: "If you use this code or the labelling approach, please cite this repository."
+type: software
+
+authors:
+  - family-names: "Bollepalli"
+    given-names: "Sri Sai Hemanth"
+    orcid: "https://orcid.org/0009-0009-8684-6763"
+
+repository-code: https://github.com/sshemanth/knee-mri-weak-supervision
+license: MIT
+year: 2026
